@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 ### Added
 ### Changed
 ### Fixed
-- `plugin.cfg`: `ARCHITECTURE=aarch64,x86_64` instead of `all`. LoxBerry 4
+- `plugin.cfg`: `ARCHITECTURE="aarch64,x86_64"` instead of `all`. LoxBerry 4
   reads the value as a list of architectures, so `all` stopped the
   installation on every system.
 - `postinstall.sh`: install `packaging`, which PyMammotion imports without
