@@ -22,9 +22,8 @@ Inbound commands (when enable_commands=true):
   Subscribe to <prefix>/<device_id>/set/<command>
   Translate to MammotionClient.send_command_with_args(...).
 
-Configuration is read from $LBPCONFIGDIR/default.json (overwritten on every
-plugin install — that's the documented LoxBerry pattern; the user re-enters
-credentials after each upgrade).
+Configuration is read from $LBPCONFIGDIR/default.json. The LoxBerry installer
+replaces it on every update; preupgrade.sh and postupgrade.sh keep the settings.
 """
 
 from __future__ import annotations
